@@ -17,8 +17,8 @@
  * along with this program.  If not, see <https://www.gnu.org/licenses/>.
  */
 
-// 本文件须以 -ffp-contract=off 编译。其中旋转向量转换与去畸变迭代的公式移植自 OpenCV（Apache-2.0，Copyright (C) 2000-2022,
-// Intel Corporation, Willow Garage Inc., Itseez Inc. and OpenCV Foundation）
+// This file must be compiled with -ffp-contract=off. The rotation-vector conversion and undistortion iteration formulas are ported from OpenCV (Apache-2.0, Copyright (C) 2000-2022,
+// Intel Corporation, Willow Garage Inc., Itseez Inc. and OpenCV Foundation).
 
 #include "mcv/decomp.h"
 

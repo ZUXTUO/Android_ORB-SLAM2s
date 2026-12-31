@@ -1,5 +1,5 @@
 /**
- * Copyright (C) 2026 Olsc <OlscStudio@outlook.com>
+ * Copyright (C) 2025-2026 Olsc <OlscStudio@outlook.com>
  *
  * This file is part of the Android ORB-SLAM2s project (a fork of ORB-SLAM2).
  *
@@ -84,6 +84,6 @@ struct AlignHoldState {
     }
 };
 
-} // namespace ORB_SLAM2
+} // namespace AR
 
 #endif // ORB_SLAM2_AR_ANCHOR_H

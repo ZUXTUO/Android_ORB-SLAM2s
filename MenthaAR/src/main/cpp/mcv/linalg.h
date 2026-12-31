@@ -17,8 +17,8 @@
  * along with this program.  If not, see <https://www.gnu.org/licenses/>.
  */
 
-// 小矩阵线性代数：Jacobi SVD、对称特征分解、SVD 回代、LU、行列式、求逆与求解。算法、迭代顺序、符号约定与阈值移植自 OpenCV（Apache-2.0，Copyright (C) 2000-2022, Intel Corporation, Willow Garage Inc.,
-// Itseez Inc. and OpenCV Foundation）的 modules/core/src/lapack.* 与 matrix_decomp.cpp，改为不依赖 OpenCV 的标量实现；数值核心文件须以关闭浮点乘加融合（-ffp-contract=off）编译，使各平台结果一致。所有矩阵均为行主序，步长以元素个数计。
+// Small-matrix linear algebra: Jacobi SVD, symmetric eigendecomposition, SVD back-substitution, LU, determinant, inversion, and solving. The algorithms, iteration order, sign conventions, and thresholds are ported from OpenCV (Apache-2.0, Copyright (C) 2000-2022, Intel Corporation, Willow Garage Inc.,
+// Itseez Inc. and OpenCV Foundation) modules/core/src/lapack.* and matrix_decomp.cpp, rewritten as scalar implementations without OpenCV; numerical core files must be compiled with fused multiply-add disabled (-ffp-contract=off) so results match across platforms. All matrices are row-major and strides are in elements.
 
 #ifndef MCV_LINALG_H
 #define MCV_LINALG_H

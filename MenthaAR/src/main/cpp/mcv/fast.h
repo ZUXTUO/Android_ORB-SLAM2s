@@ -16,9 +16,9 @@
  * You should have received a copy of the GNU General Public License
  * along with this program.  If not, see <https://www.gnu.org/licenses/>.
  *
- * FAST 角点检测的分段测试定义来自 E. Rosten 与 T. Drummond（BSD 3-Clause，Copyright (c) 2006, 2008 Edward Rosten）；
- * 逐行候选、完整判定、评分与三行滑窗非极大抑制的流程参照 OpenCV 的 FAST 实现
- * （Apache-2.0，Copyright (C) 2000-2022, Intel Corporation, Willow Garage Inc., Itseez Inc. and OpenCV Foundation）。
+ * The segment test definition for FAST corner detection comes from E. Rosten and T. Drummond (BSD 3-Clause, Copyright (c) 2006, 2008 Edward Rosten);
+ * The row-by-row candidate, full test, scoring, and three-row sliding-window non-maximum suppression flow follows OpenCV's FAST implementation
+ * (Apache-2.0, Copyright (C) 2000-2022, Intel Corporation, Willow Garage Inc., Itseez Inc. and OpenCV Foundation).
  */
 
 #ifndef MCV_FAST_H
